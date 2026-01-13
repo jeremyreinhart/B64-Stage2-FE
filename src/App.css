@@ -1,0 +1,45 @@
+html {
+  height: 100vh;
+}
+
+body {
+  height: 100%;
+}
+.todo-completed {
+  text-decoration: line-through;
+}
+
+.todo-in-completed {
+  text-decoration: none;
+}
+
+.input-task {
+  display: flex;
+  align-items: center;
+  width: 15%;
+  height: 30px;
+}
+
+.container {
+  gap: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.list-todo {
+  display: flex;
+  gap: 10px;
+}
+
+.button-add {
+  height: 20px;
+  width: 15%;
+}
+
+.button-todo {
+  margin-top: 20px;
+  width: 80px;
+  height: 40px;
+}
